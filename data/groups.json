@@ -52,6 +52,12 @@
       "comments": "5/16-5/17"
     },
     {
+      "name": "Acmer 具身智能搞机群",
+      "groupid": "1134549659",
+      "owner": "池塘",
+      "notes": "ACMer 具身智能交流群"
+    },
+    {
       "name": "ACM魔兽世界群",
       "groupid": "1135417956",
       "owner": "至圣"
@@ -61,12 +67,6 @@
       "groupid": "1043806323",
       "owner": "洛箖",
       "notes": "寻找acmer中的洛厨喵。华风夏韵，洛水天依！"
-    },
-    {
-      "name": "ACM轨道交通群",
-      "groupid": "891939679",
-      "owner": "Silencer76",
-      "notes": "欢迎讨论 火车/地铁/有轨电车/磁悬浮 等轨道上行驶的交通工具"
     }
   ],
   "contest": [
